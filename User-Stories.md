@@ -40,4 +40,20 @@ Acceptance Test: The game has effort in its visuals and looks, as well as its pa
 
 2.1
 
-As a player, I want 
+As a player, I want an end goal that is beyond the current mission, like unlockables or completions.
+
+Without progression, games don't have that long lasting factor, and are just 2 hour experiences.
+
+Constraints: None
+
+Acceptance Test: Game has some form of end goal
+
+2.2
+
+As a player, I want progression in my games, as having something to work toward and feeling stronger after every mission feels super rewarding
+
+Games that have progression have hours upon hours of replayability
+
+Constraints: None
+
+Acceptance Test: Game has some form of progression that lasts throughout your play sessions.
