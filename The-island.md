@@ -1,1 +1,0 @@
-The island gives us what we need, and no one leaves
