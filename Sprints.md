@@ -8,6 +8,9 @@ Sprint Goals:
  - Initial implementation of bot mapping/routing (Sprint 1)
  - Initial concept/theme discussion on art direction (Sprint 1)
 
+Sprint Reflection:
+ - Workflow and accomplishment of sprint goals were successful and went smoothly. These issues needed to be handled before further progress could be achieved. Moving forward, workflow across the project will improve without being bottlenecked by these initial roadblocks.
+
 *********************************************************************************************************************************************************
 
 Sprint 2 - (3/4/26 - 3/25/26)
@@ -19,6 +22,9 @@ Sprint Goals:
  - Continue discussion on game theme concepts (Sprint 2)
  - Create character models and implement them (Sprint 2)
  - Begin tower mechanic design (Sprint 2)
+
+Sprint Reflection:
+
 
 *********************************************************************************************************************************************************
 
