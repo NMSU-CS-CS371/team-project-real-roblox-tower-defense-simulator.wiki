@@ -34,7 +34,10 @@ Sprint 3 - (3/25/26 - 4/8/26)
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
-
+ - Discuss and create map concepts
+ - Discuss, create, and implement more enemy concepts
+ - Discuss, create, and implement more tower concepts
+ - Implement more fundamental game mechanics
 
 *********************************************************************************************************************************************************
 
@@ -44,6 +47,10 @@ Sprint 4 - (4/8/26 - 4/22/26)
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
+ - Finalizing Map concepts and implementation
+ - Finalizing enemy concepts and implementation
+ - Finalizing tower concepts and implementation
+ - Finalizing game mechanics
 
 
 *********************************************************************************************************************************************************
@@ -54,3 +61,7 @@ Sprint 5 - (4/22/26 - 5/6/26)
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
+ - Continued finalization of game mechanics
+ - Continued finalization of enemies
+ - Continued finalization of towers
+ - Delivery of final product
