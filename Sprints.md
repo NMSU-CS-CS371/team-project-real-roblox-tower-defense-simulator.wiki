@@ -20,8 +20,7 @@ Sprint 2 - (3/4/26 - 3/25/26)
 
 Sprint Goals: 
  - Continue discussion on game theme concepts (Sprint 2)
- - Create character models and implement them (Sprint 2)
- - Begin tower mechanic design (Sprint 2)
+ - Create map & enemy models and implement them (Sprint 2)
 
 Sprint Reflection:
 
@@ -34,7 +33,7 @@ Sprint 3 - (3/25/26 - 4/8/26)
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Discuss and create map concepts
+ - Begin tower mechanic design (Sprint 3)
  - Discuss, create, and implement more enemy concepts
  - Discuss, create, and implement more tower concepts
  - Implement more fundamental game mechanics
