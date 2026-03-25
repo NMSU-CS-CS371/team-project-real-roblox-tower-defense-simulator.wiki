@@ -21,6 +21,7 @@ Sprint 2 - (3/4/26 - 3/25/26)
 Sprint Goals: 
  - Continue discussion on game theme concepts (Sprint 2)
  - Create map & enemy models and implement them (Sprint 2)
+ - Begin tower mechanic design (Sprint 2 and 3)
 
 Sprint Reflection:
 
