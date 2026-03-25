@@ -48,12 +48,6 @@ Constraints: None
 
 Acceptance Test: Game has some form of end goal
 
-2.2
-
-As a player, I want progression in my games, as having something to work toward and feeling stronger after every mission feels super rewarding
-
-Games that have progression have hours upon hours of replayability
-
 Constraints: None
 
 Acceptance Test: Game has some form of progression that lasts throughout your play sessions.
