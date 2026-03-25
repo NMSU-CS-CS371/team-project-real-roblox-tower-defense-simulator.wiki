@@ -35,9 +35,9 @@ Sprint 3 - (3/25/26 - 4/8/26)
 
 Sprint Goals:
  - Begin tower mechanic design (Sprint 3)
- - Discuss, create, and implement more enemy concepts
- - Discuss, create, and implement more tower concepts
- - Implement more fundamental game mechanics
+ - Discuss, create, and implement more enemy concepts (Sprint 3)
+ - Discuss, create, and implement more tower concepts (Sprint 3)
+ - Implement more fundamental game mechanics (Sprint 3)
 
 *********************************************************************************************************************************************************
 
