@@ -23,8 +23,8 @@ Sprint Goals:
  - Create map & enemy models and implement them (Sprint 2)
  - Begin tower mechanic design (Sprint 2 and 3)
 
-Sprint Reflection: A clearer concept for the project as a whole was discussed and sorted out. Development of the first in game maps was completed and development of enemy types and their models progressed smoothly. Towers, their mechanics, and their models began initial development, but did not conclude during this sprint. Good progress was made, however, the scope of this sprint goal will take longer than one sprint to fully, or at least mostly, develop.
-
+Sprint Reflection:
+ - A clearer concept for the project as a whole was discussed and sorted out. Development of the first in game maps was completed and development of enemy types and their models progressed smoothly. Towers, their mechanics, and their models began initial development, but did not conclude during this sprint. Good progress was made, however, the scope of this sprint goal will take longer than one sprint to fully, or at least mostly, develop.
 
 *********************************************************************************************************************************************************
 
