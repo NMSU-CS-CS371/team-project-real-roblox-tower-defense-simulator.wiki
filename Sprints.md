@@ -38,7 +38,7 @@ Sprint Goals:
  - Discuss, create, and implement more enemy concepts (Sprint 3)
  - Discuss, create, and implement more tower concepts (Sprint 3)
  - Implement more fundamental game mechanics (Sprint 3)
- - Continue development on in game maps (Sprint 3)
+ - Concept discussion for future/possible maps (Sprint 3)
 
 *********************************************************************************************************************************************************
 
