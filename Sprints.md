@@ -52,6 +52,7 @@ Sprint 4 - (4/8/26 - 4/22/26)
 
 Sprint Goals:
  - Adding finishing touches to game map (Sprint 4)
+ - Initial implementation of lobby/hub area (Sprint 4)
  - Finalizing enemy concepts and implementation (Sprint 4)
  - Finalizing tower concepts and implementation (Sprint 4)
  - Implementing more fundamental game mechanics (Sprint 4)
