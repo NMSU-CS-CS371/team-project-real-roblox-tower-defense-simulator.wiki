@@ -40,6 +40,9 @@ Sprint Goals:
  - Implement more fundamental game mechanics (Sprint 3)
  - Concept discussion for future/possible maps (Sprint 3)
 
+Sprint reflection:
+ - Initial implementation of towers and their mechanics (targeting spawned enemies when in range) and their animations was successful, and can be replicated with further implementation of more tower concepts. These tower concepts were discussed during this sprint as well. Discussion of enemy concepts was also conducted during this sprint, and many of their animations were implemented as well. Many basic and fundamental game mechanics saw a lot of progress, and some have been implemented. Mechanics like the round progression, the ability to place down towers on the map, the placement bounds for those towers, and displaying of the health for the base that is being defended. Discussion for the possibility of future map implementation was conducted. The team decided that aside from a lobby/hub map for selecting and waiting for a match to start, the implementation of more game maps would not be feasible given the time constraints the project faces. Effort towards in-game maps will be shelved for now, allowing us to place more focus on the mechanics that can be implemented and improved on given the time constraints.
+
 *********************************************************************************************************************************************************
 
 Sprint 4 - (4/8/26 - 4/22/26)
