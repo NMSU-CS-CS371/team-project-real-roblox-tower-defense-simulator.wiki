@@ -69,6 +69,7 @@ Sprint 5 - (4/22/26 - 5/6/26)
 
 Sprint Goals:
  - Continued finalization of game mechanics (Sprint 5)
+ - Finalization of lobby/hub area (Sprint 5)
  - Continued finalization of enemies (Sprint 5)
  - Continued finalization of towers (Sprint 5)
  - Delivery of final product (Sprint 5)
