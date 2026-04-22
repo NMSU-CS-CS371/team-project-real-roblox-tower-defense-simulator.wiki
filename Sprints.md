@@ -57,6 +57,8 @@ Sprint Goals:
  - Finalizing tower concepts and implementation (Sprint 4)
  - Implementing more fundamental game mechanics (Sprint 4)
 
+Sprint Reflection:
+ Development on the in-game map has seen major progress. An improved environment design outside of the main playing area, along with implementation of new flourishes and detail in the playable area. However, as we are still in the testing phase of many of the basic game mechanics, testing is being done on the older version of the map, with plans to transfer over once those tests mostly conclude. The lobby/hub area saw goo progress as well. The hub area concept has been fleshed out and functionality testing has begun. Enemy concepts have been finalized, and implementation will continue into the next sprint as planned. Tower concepts have increased, however they are not finalized. We plan to leave room for more towers to be added in the future, so finalization of concepts for towers is not a current goal. Tower and tower mechanic implementation has seen good progress. More fundamental mechanics have been implemented, and others have been improved on. Overall, many of these improvements lay the groundwork for major progress to be made in the next sprint.
 
 *********************************************************************************************************************************************************
 
@@ -66,7 +68,7 @@ Sprint 5 - (4/22/26 - 5/6/26)
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Continued finalization of game mechanics
- - Continued finalization of enemies
- - Continued finalization of towers
- - Delivery of final product
+ - Continued finalization of game mechanics (Sprint 5)
+ - Continued finalization of enemies (Sprint 5)
+ - Continued finalization of towers (Sprint 5)
+ - Delivery of final product (Sprint 5)
