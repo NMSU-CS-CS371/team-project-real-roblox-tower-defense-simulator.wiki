@@ -13,7 +13,7 @@ Sprint Reflection:
 
 *********************************************************************************************************************************************************
 
-### Sprint 2 - (3/4/26 - 3/25/26)
+## Sprint 2 - (3/4/26 - 3/25/26)
  * Scrum Master: Andrew
  * Technical Lead: Kurtis
  * Scrum Devs:  Kurtis, Michael, Andrew, Jose, David
@@ -28,7 +28,7 @@ Sprint Reflection:
 
 *********************************************************************************************************************************************************
 
-### Sprint 3 - (3/25/26 - 4/8/26)
+## Sprint 3 - (3/25/26 - 4/8/26)
  * Scrum Master: Andrew
  * Technical Lead: Kurtis
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
@@ -45,7 +45,7 @@ Sprint reflection:
 
 *********************************************************************************************************************************************************
 
-### Sprint 4 - (4/8/26 - 4/22/26)
+## Sprint 4 - (4/8/26 - 4/22/26)
  * Scrum Master: Andrew
  * Technical Lead: Kurtis
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
@@ -62,7 +62,7 @@ Sprint Reflection:
 
 *********************************************************************************************************************************************************
 
-### Sprint 5 - (4/22/26 - 5/6/26)
+## Sprint 5 - (4/22/26 - 5/6/26)
  * Scrum Master: Andrew
  * Technical Lead: Kurtis
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
