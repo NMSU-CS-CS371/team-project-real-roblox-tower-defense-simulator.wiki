@@ -43,7 +43,6 @@ Sprint Goals:
 Sprint reflection:
  - Initial implementation of towers and their mechanics (targeting spawned enemies when in range) and their animations was successful, and can be replicated with further implementation of more tower concepts. These tower concepts were discussed during this sprint as well. Discussion of enemy concepts was also conducted during this sprint, and many of their animations were implemented as well. Many basic and fundamental game mechanics saw a lot of progress, and some have been implemented. Mechanics like the round progression, the ability to place down towers on the map, the placement bounds for those towers, and displaying of the health for the base that is being defended. Discussion for the possibility of future map implementation was conducted. The team decided that aside from a lobby/hub map for selecting and waiting for a match to start, the implementation of more game maps would not be feasible given the time constraints the project faces. Effort towards in-game maps will be shelved for now, allowing us to place more focus on the mechanics that can be implemented and improved on given the time constraints.
 
-*********************************************************************************************************************************************************
 
 ## Sprint 4 - (4/8/26 - 4/22/26)
  * Scrum Master: Andrew
@@ -60,7 +59,6 @@ Sprint Goals:
 Sprint Reflection:
  Development on the in-game map has seen major progress. An improved environment design outside of the main playing area, along with implementation of new flourishes and detail in the playable area. However, as we are still in the testing phase of many of the basic game mechanics, testing is being done on the older version of the map, with plans to transfer over once those tests mostly conclude. The lobby/hub area saw goo progress as well. The hub area concept has been fleshed out and functionality testing has begun. Enemy concepts have been finalized, and implementation will continue into the next sprint as planned. Tower concepts have increased, however they are not finalized. We plan to leave room for more towers to be added in the future, so finalization of concepts for towers is not a current goal. Tower and tower mechanic implementation has seen good progress. More fundamental mechanics have been implemented, and others have been improved on. Overall, many of these improvements lay the groundwork for major progress to be made in the next sprint.
 
-*********************************************************************************************************************************************************
 
 ## Sprint 5 - (4/22/26 - 5/6/26)
  * Scrum Master: Andrew
