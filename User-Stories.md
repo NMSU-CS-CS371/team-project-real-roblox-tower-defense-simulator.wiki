@@ -1,4 +1,4 @@
-1.0 
+## 1.0 
 
 As a player, I want a game that requires me to think and weigh my options before making choices that will affect me
 
@@ -8,7 +8,7 @@ Constraints: None
 
 Acceptance Test: Game has decision making and requires that decision making to either win/be competitive to other players
 
-1.1
+### 1.1
 
 As a player, I like to feel powerful when making the right choices, and see how my choices affect my gameplay
 
@@ -18,7 +18,7 @@ Constraints: None
 
 Acceptance Test: Game has a positive feedback loop, where the player feels rewarded for making good decisions. This could be either the clear time of the stage being faster, or seeing a higher damage number, etc.
 
-1.2
+### 1.2
 
 As a player, I want to be able to create strategies and use said strategies to my advantage
 
@@ -28,7 +28,7 @@ Constraints: None
 
 Acceptance Test: The game has to have some towers/defenders that have synergy with one another, and using those together should be effective to promote using them.
 
-2.0
+## 2.0
 
 As a player, I want a stylish game that really draws my attention with its style
 
@@ -38,7 +38,7 @@ Constraints: None
 
 Acceptance Test: The game has effort in its visuals and looks, as well as its pathing and design
 
-2.1
+### 2.1
 
 As a player, I want an end goal that is beyond the current mission, like unlockables or completions.
 
