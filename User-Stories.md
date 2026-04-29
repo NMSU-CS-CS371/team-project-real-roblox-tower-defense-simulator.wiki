@@ -1,4 +1,4 @@
-## 1.0 
+### 1.0 
 
 As a player, I want a game that requires me to think and weigh my options before making choices that will affect me
 
@@ -34,7 +34,7 @@ Acceptance Test: The game has to have some towers/defenders that have synergy wi
 
 *********************************************************************************************************************************************************
 
-## 2.0
+### 2.0
 
 As a player, I want a stylish game that really draws my attention with its style
 
