@@ -1,4 +1,4 @@
-###Sprint 1 - (2/11/26 - 3/4/26)
+### Sprint 1 - (2/11/26 - 3/4/26)
  * Scrum Master: Andrew
  * Technical Lead: Kurtis
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
