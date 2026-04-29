@@ -1,4 +1,4 @@
-# 1.0 
+## 1.0 
 
 As a player, I want a game that requires me to think and weigh my options before making choices that will affect me
 
