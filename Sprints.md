@@ -11,7 +11,6 @@ Sprint Goals:
 Sprint Reflection:
  - Workflow and accomplishment of sprint goals were successful and went smoothly. These issues needed to be handled before further progress could be achieved. Moving forward, workflow across the project will improve without being bottlenecked by these initial roadblocks.
 
-*********************************************************************************************************************************************************
 
 ## Sprint 2 - (3/4/26 - 3/25/26)
  * Scrum Master: Andrew
