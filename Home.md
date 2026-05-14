@@ -12,8 +12,5 @@ Team Members:
  - Andrew Pavia
 
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+[Headers](#headers)
+[Emphasis](#emphasis)
