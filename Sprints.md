@@ -4,9 +4,12 @@
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Lay groundwork for game/map mechanics (Sprint 1)
- - Initial implementation of bot mapping/routing (Sprint 1)
- - Initial concept/theme discussion on art direction (Sprint 1)
+ - Lay groundwork for game/map mechanics (Sprint 1) - 3 pts
+ - Initial implementation of bot mapping/routing (Sprint 1) - 3 pts
+ - Initial concept/theme discussion on art direction (Sprint 1) - 3 pts
+
+Sprint Velocity:
+ - 9 points
 
 Team Performance:
  - Kurtis: Groundwork for initial game/map mechanics and bot mapping (20)
@@ -26,9 +29,12 @@ Sprint Reflection:
  * Scrum Devs:  Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals: 
- - Continue discussion on game theme concepts (Sprint 2)
- - Create map & enemy models and implement them (Sprint 2)
- - Begin tower mechanic design (Sprint 2 and 3)
+ - Continue discussion on game theme concepts (Sprint 2) - 5 pts
+ - Create map & enemy models and implement them (Sprint 2) - 5 pts
+ - Begin tower mechanic design (Sprint 2 and 3) - 5 pts
+
+Sprint Velocity:
+ - 15 points
 
 Team Performance:
  - Kurtis: Tower mechanic design and tower modeling (20)
@@ -48,11 +54,14 @@ Sprint Reflection:
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Begin tower mechanic design (Sprint 3)
- - Discuss, create, and implement more enemy concepts (Sprint 3)
- - Discuss, create, and implement more tower concepts (Sprint 3)
- - Implement more fundamental game mechanics (Sprint 3)
- - Concept discussion for future/possible maps (Sprint 3)
+ - Begin tower mechanic design (Sprint 3) - 5 pts
+ - Discuss, create, and implement more enemy concepts (Sprint 3) - 5 pts
+ - Discuss, create, and implement more tower concepts (Sprint 3) - 5 pts
+ - Implement more fundamental game mechanics (Sprint 3) - 5 pts
+ - Concept discussion for future/possible maps (Sprint 3) - 5 pts
+
+Sprint Velocity:
+ - 20 points
 
 Team Performance:
  - Kurtis: Fundamental game mechanics (20)
@@ -72,11 +81,14 @@ Sprint reflection:
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Adding finishing touches to game map (Sprint 4)
- - Initial implementation of lobby/hub area (Sprint 4)
- - Finalizing enemy concepts and implementation (Sprint 4)
- - Finalizing tower concepts and implementation (Sprint 4)
- - Implementing more fundamental game mechanics (Sprint 4)
+ - Adding finishing touches to game map (Sprint 4) - 5 pts
+ - Initial implementation of lobby/hub area (Sprint 4) - 5 pts
+ - Finalizing enemy concepts and implementation (Sprint 4) - 5 pts
+ - Finalizing tower concepts and implementation (Sprint 4) - 5 pts
+ - Implementing more fundamental game mechanics (Sprint 4) - 5 pts
+
+Sprint Velocity:
+ - 25 points
 
 Team Performance:
  - Kurtis: Implementing fundamental game mechanics (20)
@@ -96,11 +108,17 @@ Sprint Reflection:
  * Scrum Devs: Kurtis, Michael, Andrew, Jose, David
 
 Sprint Goals:
- - Continued finalization of game mechanics (Sprint 5)
- - Finalization of lobby/hub area (Sprint 5)
- - Continued finalization of enemies (Sprint 5)
- - Continued finalization of towers (Sprint 5)
- - Delivery of final product (Sprint 5)
+ - Continued finalization of game mechanics (Sprint 5) - 5 pts
+ - Finalization of lobby/hub area (Sprint 5) - 5 pts
+ - Continued finalization of enemies (Sprint 5) - 5 pts
+ - Continued finalization of towers (Sprint 5) - 5 pts
+ - Delivery of final product (Sprint 5) - 10 pts
+
+Sprint Velocity:
+ - 30 points
+
+Average Sprint Velocity:
+ - 19.8 points
 
 Team Performance:
  - Kurtis: Finalization of game mechanics (20)
