@@ -27,3 +27,5 @@ We are seeking to create a fun and engaging experience on Roblox within the genr
 [Sprints](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/Sprints)
 
 [User Stories](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/User-Stories)
+
+[Verification and Validation](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/Verification-and-Validation)
