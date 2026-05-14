@@ -12,6 +12,6 @@ Team Members:
  - Andrew Pavia
 
 ##### Table of Contents  
-[Classs UML Diagram](#[class uml diagram])
+[Classs UML Diagram](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/Class-UML-Diagram)
 
-[Emphasis](#emphasis)
+[Emphasis](#emphasis
