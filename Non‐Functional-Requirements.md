@@ -8,11 +8,15 @@ This system does not require any more security than a typical application or Rob
 
 *********************************************************************************************************************************************************
 
-## Performance
+### Performance
 Users should expect the game to load in a reasonable amount of time and respond quickly to player input. Core gameplay actions such as placing towers, upgrading units, starting rounds, and enemy movement should occur smoothly without noticeable delay under normal conditions. The system should maintain stable frame rates and avoid unnecessary lag, especially during active waves with many enemies or visual effects. Performance expectations should be realistic for a standard Roblox experience.
 
-## Usability
+*********************************************************************************************************************************************************
+
+### Usability
 This application should be quite usable for even beginner Roblox players. We will have instructions and they will be easy to follow. This will be an easy game to play.
 
-## Reliability
+*********************************************************************************************************************************************************
+
+### Reliability
 The product must be reliable enough to support uninterrupted gameplay sessions and fair game outcomes. Core systems such as enemy pathing, wave spawning, tower attacks, health tracking, and reward distribution must work consistently each time the game is played, as they are automated.
