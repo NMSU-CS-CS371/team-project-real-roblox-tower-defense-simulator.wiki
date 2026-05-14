@@ -4,7 +4,7 @@ We are seeking to create a fun and engaging experience on Roblox within the genr
 
 *********************************************************************************************************************************************************
 
-Team Members:
+## Team Members
  - Kurtis Reese
  - Jose Ornales
  - David Quaye
