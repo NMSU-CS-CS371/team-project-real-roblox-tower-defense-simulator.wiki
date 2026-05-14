@@ -1,0 +1,5 @@
+## Verification and Validation
+
+The vast majority of testing was done actively along with implementation. The Roblox Studio environment allows for quick and easy verification testing immediately after implementation or adjustment of already implemented elements. So the time between implementation and finding issues with the initial implementation was short.
+
+Validation testing on the other hand was not as easy. The team didn't have a solid grasp on the customer needs of our project until halfway through the project timeline. Beyond that, the game being developed couldn't be validation tested unless it was fully published onto Roblox. With the way parts of the project developed, publishing the game was not feasible until around the completion of sprint 5. Due to this, Most of the validation testing was done during the live in-class demo at the end of the sprint. This scenario did have some benefits however, as having outside perspectives playtest the game provided valuable insight that would not have been gained otherwise if testing was only done within the team.
