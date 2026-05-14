@@ -1,6 +1,6 @@
 ### Hardware and External Software Requirements
 This game is intended to run on any laptop that generally has the capacity to run Roblox. Users should be able to access the game on any desktop or laptop computer with a preferable minimum of 8gb RAM. A high-performance gaming computer is not required, but the user should have a device capable of running Roblox smoothly, with a stable internet connection and enough memory to load the game assets. The product depends on the Roblox platform, meaning users must have Roblox installed or be able to launch it through the supported Roblox application. In terms of maintenance, users must have Roblox Studio installed and have a machine with the ability to run the application smoothly.
-
+*********************************************************************************************************************************************************
 ## Security
 This system does not require any more security than a typical application or Roblox game. Users should, as usual, avoid putting any sensitive information like credit card, social security, and identification card numbers anywhere inside the game. Users should also avoid suspicious plugins and such. 
 
