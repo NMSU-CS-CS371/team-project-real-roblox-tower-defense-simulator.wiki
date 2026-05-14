@@ -1,4 +1,4 @@
-![alt](url)
+![alt](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/blob/main/UML%20Diagram.png)
 [UML class tower defense 2- Page 2.pdf](https://github.com/user-attachments/files/26580148/UML.class.tower.defense.2-.Page.2.pdf)
 
 
