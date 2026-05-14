@@ -12,6 +12,6 @@ Team Members:
  - Andrew Pavia
 
 ##### Table of Contents  
-[Headers](#headers)
+[Classs UML Diagram](#class uml diagram)
 
 [Emphasis](#emphasis)
