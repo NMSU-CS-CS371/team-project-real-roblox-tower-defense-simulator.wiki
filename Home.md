@@ -11,7 +11,9 @@ We are seeking to create a fun and engaging experience on Roblox within the genr
  - Micheal Gremes
  - Andrew Pavia
 
-##### Table of Contents  
+*********************************************************************************************************************************************************
+
+### Table of Contents  
 [Class UML Diagram](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/Class-UML-Diagram)
 
 [Domain Modeling](https://github.com/NMSU-CS-CS371/team-project-real-roblox-tower-defense-simulator/wiki/Domain-Modeling)
