@@ -118,7 +118,7 @@ Sprint Velocity:
  - 30 points
 
 Average Sprint Velocity:
- - 19.8 points
+ - 19.8 points per sprint
 
 Team Performance:
  - Kurtis: Finalization of game mechanics (20)
